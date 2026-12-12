@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+backend/build/
+*.zip
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+.terraform.lock.hcl
+infra/backend.tf
+
+# Ambiente e Sistema Operacional
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
