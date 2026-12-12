@@ -1,0 +1,4 @@
+fastapi
+mangum
+httpx
+pydantic>=2
